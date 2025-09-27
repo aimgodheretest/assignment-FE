@@ -8,12 +8,12 @@ function Header() {
     <header className="bg-black text-white flex items-center justify-between relative h-16 px-6">
       <div className="flex items-center gap-2">
         <img
-          src="./src/assets/insights-logo.png"
+          src="./public/assets/insights-logo.png"
           alt="Logo"
           className="h-10 w-10  hover:cursor-pointer transition-transform duration-300 ease-out hover:scale-105"
         />
         <img
-          src="./src/assets/logo-maven.png"
+          src="./public/assets/logo-maven.png"
           alt="MavenMagnet"
           className="h-8 hover:cursor-pointer transition-transform duration-300 ease-out hover:scale-105"
         />
